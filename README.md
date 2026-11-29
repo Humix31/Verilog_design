@@ -38,7 +38,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 09 | 4:1 Multiplexer | Completed |
 | 10 | 8:1 Multiplexer | Completed |
 | 11 | 16:1 Multiplexer | Completed |
-| 12 | 32:1 Multiplexer | In Progress |
+| 12 | 32:1 Multiplexer | Completed |
 
 ### 3. Demultiplexers (DEMUX)
 
