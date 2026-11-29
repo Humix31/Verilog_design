@@ -50,29 +50,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 16 | 1:16 Demultiplexer | Completed |
 | 17 | 1:32 Demultiplexer | Completed |
 
-*Project statuses are updated as simulations and implementations are completed.*
-
-## Repository Structure
-
-VERILOG/
-│
-├── Logic_Gates/
-│
-├── MUX/
-│   ├── mux_2to1/
-│   ├── mux_4to1/
-│   ├── mux_8to1/
-│   ├── mux_16to1/
-│   └── mux_32to1/
-│
-├── DEMUX/
-│   ├── demux_1to2/
-│   └── demux_1to4/
-│
-└── README.
-
-
-The folder structure may evolve as more digital design projects are added.
+*Project statuses are updated as simulations and implementations are completed.
 
 ## Learning Approach
 
