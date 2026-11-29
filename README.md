@@ -45,7 +45,10 @@ The main objective is to strengthen my understanding of digital electronics and 
 | No. | Project | Status |
 |---|---|---|
 | 13 | 1:2 Demultiplexer | Completed |
-| 14 | 1:4 Demultiplexer | In Progress |
+| 14 | 1:4 Demultiplexer | Completed |
+| 15 | 1:8 Demultiplexer | Completed |
+| 16 | 1:16 Demultiplexer | Completed |
+| 17 | 1:32 Demultiplexer | Completed |
 
 *Project statuses are updated as simulations and implementations are completed.*
 
