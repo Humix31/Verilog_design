@@ -50,6 +50,10 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 16 | 1:16 Demultiplexer | Completed |
 | 17 | 1:32 Demultiplexer | Completed |
 
+| No. | Project | Status |
+|---|---|---|
+| 18 | 4:2 Encoder | Completed |
+
 *Project statuses are updated as simulations and implementations are completed.
 
 ## Learning Approach
