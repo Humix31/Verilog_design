@@ -44,3 +44,21 @@ always @(*) begin
 end
 
 endmodule
+
+/*
+1:32 DEMUX
+One data input
+Five select lines
+Thirty-two outputs
+
+
+module demux_1to32(
+    input D,
+    input [4:0] S,
+    output [31:0] Y
+);
+
+assign Y = D ? (32'b1 << S) : 32'b0;
+
+endmodule
+*/
