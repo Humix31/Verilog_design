@@ -54,6 +54,8 @@ The main objective is to strengthen my understanding of digital electronics and 
 | No. | Project | Status |
 |---|---|---|
 | 18 | 4:2 Encoder | Completed |
+| 19 | 8:2 Encoder | Completed |
+| 20 | 16:4 Encoder | Completed |
 
 *Project statuses are updated as simulations and implementations are completed.
 
