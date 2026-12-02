@@ -59,6 +59,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 21 | 32:5 Encoder | Completed |
 
 ### 5. Decoder
+| No. | Project | Status |
 |---|---|---|
 | 22 | 2:4 Decoder | Completed |
 
