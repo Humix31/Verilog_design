@@ -63,12 +63,15 @@ The main objective is to strengthen my understanding of digital electronics and 
 |---|---|---|
 | 22 | 2:4 Decoder | Completed |
 | 23 | 3:8 Decoder | Completed |
+<<<<<<< HEAD
 | 24 | 4:16 Decoder | Completed |
 
 ### 6. Bcd to 7 segment display
 | No. | Project | Status |
 |---|---|---|
 | 25 | Bcd to 7 segment Display | Completed |
+=======
+>>>>>>> 153a1f6d553f4e90d42ce84dc27c440d2b91d27e
 
 *Project statuses are updated as simulations and implementations are completed.
 
