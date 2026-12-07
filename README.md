@@ -70,6 +70,10 @@ The main objective is to strengthen my understanding of digital electronics and 
 |---|---|---|
 | 25 | Bcd to 7 segment Display | Completed |
 
+### 7. 4 bit magnitude comparator
+| No. | Project | Status |
+|---|---|---|
+| 26 | 4 bit magnitude comparator | Completed |
 
 *Project statuses are updated as simulations and implementations are completed.
 
