@@ -75,7 +75,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 |---|---|---|
 | 26 | 4 bit magnitude comparator | Completed |
 
-### 8.Full adder
+### 8. Full adder
 | No. | Project | Status |
 |---|---|---|
 | 27 | Full adder | Completed |
