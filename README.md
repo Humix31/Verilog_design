@@ -81,7 +81,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 27 | Full adder | Completed |
 | 28 | 4 bit ripple carry adder | Completed |
 
-### 8. 4 bit adder Subtractor
+### 9. 4 bit adder Subtractor
 | No. | Project | Status |
 |---|---|---|
 | 29 | 4 bit adder subtractor | Completed |
