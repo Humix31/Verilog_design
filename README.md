@@ -86,6 +86,11 @@ The main objective is to strengthen my understanding of digital electronics and 
 |---|---|---|
 | 29 | 4 bit adder subtractor | Completed |
 
+### 10. 4 bit ALU
+| No. | Project | Status |
+|---|---|---|
+| 30 | 4 bit ALU | Completed |
+
 
 *Project statuses are updated as simulations and implementations are completed.
 
