@@ -91,6 +91,12 @@ The main objective is to strengthen my understanding of digital electronics and 
 |---|---|---|
 | 30 | 4 bit ALU | Completed |
 
+### 11. Flip-Flop
+| No. | Project | Status |
+|---|---|---|
+| 31 | D Flip-Flop | Completed |
+| 32 | SR Latch | Completed |
+
 
 *Project statuses are updated as simulations and implementations are completed.
 
