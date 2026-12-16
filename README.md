@@ -97,6 +97,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 31 | D Flip-Flop | Completed |
 | 32 | SR Latch | Completed |
 | 33 | SR Latch using NOR  | Completed |
+| 34 | D Latch  | Completed |
 
 *Project statuses are updated as simulations and implementations are completed.
 
