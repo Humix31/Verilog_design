@@ -1,4 +1,3 @@
-// Testbench
 module tb_d_latch;
 
 reg D, EN;
