@@ -101,7 +101,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 35 | D flip flop using asynchronous reset | Completed |
 | 36 | D flip flop using synchronous reset | Completed |
 | 37 | D flip flop with enable | Completed |
-
+| 38 | JK flip flop | Completed |
 
 *Project statuses are updated as simulations and implementations are completed.
 
