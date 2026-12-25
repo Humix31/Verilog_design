@@ -109,6 +109,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 39 | 4 bit register with enable | Completed |
 | 40 | 4 bit SISO | Completed |
 | 41 | 4 bit PISO | Completed |
+| 42 | 4 bit PIPO | Completed |
 
 *Project statuses are updated as simulations and implementations are completed.
 
