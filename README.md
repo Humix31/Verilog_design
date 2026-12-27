@@ -110,7 +110,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 40 | 4 bit SISO | Completed |
 | 41 | 4 bit PISO | Completed |
 | 42 | 4 bit PIPO | Completed |
-| 43 | 4 bit Universal Shift Register |
+| 43 | 4 bit Universal Shift Register | Completed |
 
 ### 13. Ring Counter
 | No. | Project | Status |
