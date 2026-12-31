@@ -123,7 +123,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 ### 14. Sequence Detector(1011)
 | No. | Project | Status |
 |---|---|---|
-| 48 | Sequence Detector(1011) |
+| 48 | Sequence Detector(1011) | Completed |
 
 
 *Project statuses are updated as simulations and implementations are completed.
