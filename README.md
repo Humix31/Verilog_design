@@ -120,6 +120,9 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 46 | 4 bit Binary Up Counter | Completed |
 | 47 | 4 bit Bidirectional Shift register | Completed |
 
+### 14. 45 - Sequence Detector(1011)
+
+
 *Project statuses are updated as simulations and implementations are completed.
 
 ## Learning Approach
