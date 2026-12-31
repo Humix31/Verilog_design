@@ -118,6 +118,7 @@ The main objective is to strengthen my understanding of digital electronics and 
 | 44 | 4 bit Ring Counter | Completed |
 | 45 | 4 bit Johnson Counter | Completed |
 | 46 | 4 bit Binary Up Counter | Completed |
+| 47 | 4 bit Bidirectional Shift register | Completed |
 
 *Project statuses are updated as simulations and implementations are completed.
 
