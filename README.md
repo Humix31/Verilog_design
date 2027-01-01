@@ -125,6 +125,10 @@ The main objective is to strengthen my understanding of digital electronics and 
 |---|---|---|
 | 48 | Sequence Detector(1011) | Completed |
 
+### 14. 8-bit Synchronous FIFO
+| No. | Project | Status |
+|---|---|---|
+| 49 | 8-bit Synchronous FIFO | Completed |
 
 *Project statuses are updated as simulations and implementations are completed.
 
